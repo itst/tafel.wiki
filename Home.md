@@ -8,4 +8,4 @@ See https://tafel.itst.org/app as an example.
 
 Tafel works on your computer as well as with tablets – I don't own an Android tablet right now, so I could only test it via simulators.
 
-For examples of that Tafel can do, see [Showcases].
+For examples of that Tafel can do, see [[Showcacses]].
