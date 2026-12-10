@@ -8,4 +8,6 @@ See https://tafel.itst.org/app as an example.
 
 Tafel works on your computer as well as with tablets – I don't own an Android tablet right now, so I could only test it via simulators.
 
-For examples of what Tafel can do, see [[Showcases]].
+- [[Features]]: what Tafel looks like and what you can put on a board
+- [[Templates]]: the workshop templates that come with Tafel
+- [[Showcases]]: well-known diagrams, redrawn in Tafel
